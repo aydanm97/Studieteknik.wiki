@@ -1,9 +1,9 @@
-# H1
-Studieteknik
+# Studieteknik
 
-### H3
-Målpind :[Se Målpind](https://github.com/aydanm97/Studieteknik/wiki/M%C3%A5lpind)
 
-### H3
+### Målpind :[Se Målpind](https://github.com/aydanm97/Studieteknik/wiki/M%C3%A5lpind)
 
-Markdown: [Tutorial](https://www.markdowntutorial.com)
+
+### Markdown: [Tutorial](https://www.markdowntutorial.com)
+
+
