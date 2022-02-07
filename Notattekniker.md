@@ -40,7 +40,7 @@ Et Mind map er et diagram til visning af opgaver, ord, begreber eller elementer,
 ### Flow
 En meget intuitiv metode, hvor man noterer og tegner, og især laver pile som forbinder noterne på en mindre hierarkisk måde.
 
-###Write on slide
+### Write on slide
 Det er nice at kunne lave sine noter på læreres præsentation.
 
 Det kræver dog:
