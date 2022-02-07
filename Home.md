@@ -6,4 +6,4 @@
 
 ### Markdown: [Tutorial](https://www.markdowntutorial.com)
 
-# Notatmetoder
+### Notatmetoder: [Læs her](https://github.com/aydanm97/Studieteknik/wiki/Notattekniker#cornell-metode)
