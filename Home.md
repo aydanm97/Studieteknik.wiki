@@ -7,3 +7,5 @@
 ### Markdown: [Tutorial](https://www.markdowntutorial.com)
 
 ### Notatmetoder: [Læs her](https://github.com/aydanm97/Studieteknik/wiki/Notattekniker#cornell-metode)
+
+### Noter fra gruppeopgaven :[Se her](https://github.com/aydanm97/Studieteknik/wiki/Noter-Kapitel-9)
