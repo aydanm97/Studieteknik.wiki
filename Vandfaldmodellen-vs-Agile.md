@@ -3,3 +3,5 @@ Når vi taler om traditionel projektledelse tænker vi på plandrevet projektled
 
 I den agile tilgang arbejder man med flere korte gennemløb i projektets faser. Kunden inddrages aktivt allerede i starten af projektet, og prioriteringer samt overordnede mål er kendt for alle, der arbejder i projektet. Projektet leverer løbende små bidder af funktionalitet, så kunden hurtigt får udbytte af produktet. Detalje krav fastlægges undervejs i samarbejde med kunden, efterhånden som det færdige produkt tager form, så der altid er fokus på brugernes behov. Man kan sige, at fremgangsmåden er forandringsdrevet.
 ![](https://www.kaastrupandersen.dk/app/uploads/2018/01/Implementeringsgrafik-2-600x271.png)
+
+Jeg tror man kan godt bruge Scrum også i vandfaldsmodellen.
