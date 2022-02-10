@@ -12,3 +12,5 @@
 ### Vandfaldsmetoden vs Agile [Se her](https://github.com/aydanm97/Studieteknik/wiki/Vandfaldmodellen-vs-Agile)
 
 ### Usecase [Se her](https://github.com/aydanm97/Studieteknik/wiki/UseCase)
+
+### Wireframe Opgave 2/2 [Se her](https://github.com/aydanm97/Studieteknik/wiki/Wireframes,-mockup-eller-prototype-Opgave-2-2)
