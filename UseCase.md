@@ -1,1 +1,2 @@
+I systemudvikling er en use case eller brugsmønster en teknik til at afdække krav. Det kan enten være krav til et nyt system eller krav til ændring af et eksisterende system. Hver use case indeholder en eller flere scenarier der viser hvordan systemet skal interagere med en bruger eller et andet system for at løse en specifik opgave som systemet skal kunne.
 ![UseCase](https://i.ibb.co/QjMKCDj/usecase.png)
